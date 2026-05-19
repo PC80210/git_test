@@ -8,7 +8,7 @@ public class Sample01 {
 		System.out.print("寺崎悠真");
 		System.out.print("22");
 		System.out.print("ソルクシーズグループ");
-
+		System.out.print("田町");
 	}
 
 }
